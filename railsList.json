@@ -3,7 +3,7 @@
     {
       "railId": "hero_banners",
       "title": "Featured Spotlight",
-      "layoutType": [],
+      "layoutType": "HERO_BANNER",
       "items": [
         {
           "id": "vid_bbb",
