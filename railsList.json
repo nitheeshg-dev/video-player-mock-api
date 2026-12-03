@@ -1,6 +1,6 @@
 {
   "carousels": [
-    [
+    {
       "railId": "hero_banners",
       "title": "Featured Spotlight",
       "layoutType": "HERO_BANNER",
